@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ASTRO KHAN</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <canvas id="space"></canvas>
+
+  <header>
+    <p>открой тайны звезд и своей судьбы</p>
+    <h1 id="astro-title">
+      <span>A</span><span>S</span><span>T</span><span>R</span><span>O</span> <span>K</span><span>H</span><span>A</span><span>N</span>
+    </h1>
+
+    <div class="social-buttons">
+    <a href="https://t.me/твой_ник" class="btn telegram" target="_blank">Telegram</a>
+    <a href="https://vk.com/твой_ник" class="btn vk" target="_blank">VK</a>
+    <a href="https://instagram.com/твой_ник" class="btn instagram" target="_blank">Instagram</a>
+    </div>
+
+  </header>
+
+  <section class="zodiac-selection">
+    <h2>Выбери свой знак зодиака</h2>
+    <ul>
+      <li>♈ Овен</li>
+      <li>♉ Телец</li>
+      <li>♊ Близнецы <a href="aquarius.html" class="btn">Подробнее</a></li>
+      <li>♋ Рак</li>
+      <li>♌ Лев</li>
+      <li>♍ Дева</li>
+      <li>♎ Весы</li>
+      <li>♏ Скорпион</li>
+      <li>♐ Стрелец</li>
+      <li>♑ Козерог</li>
+      <li>♒ Водолей <a href="aquarius.html" class="btn">Подробнее</a></li>
+      <li>♓ Рыбы</li>
+    </ul>
+  </section>
+
+  <div class="intro-wrap">
+    <section class="intro">
+      <h2 class="intro__title" data-typewrite>Звёзды зовут — ты готов услышать их голос?</h2>
+      <p>Добро пожаловать в мир астрологии — место, где звёзды рассказывают истории, а планеты намекают на путь. Здесь вы найдёте знания, толкования и вдохновение, чтобы лучше понимать себя и окружающий мир.</p>
+    </section>
+  </div>
+
+  <script src="header-ground.js" defer></script>
+  <script src="typewriter.js" defer></script>
+  <script type="module" src="solar-background.js"></script>
+  <script type="module" src="intro-dynamics.js"></script>
+</body>
+</html>
